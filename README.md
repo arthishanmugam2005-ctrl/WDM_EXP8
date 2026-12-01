@@ -1,6 +1,6 @@
 ### EX8 Web Scraping On E-commerce platform using BeautifulSoup
 ### DATE: 01/12/2026
-### Reg No: 212225220011s
+### Reg No: 212225220011
 ### AIM: To perform Web Scraping on Amazon using (beautifulsoup) Python.
 ### Description: 
 <div align = "justify">
